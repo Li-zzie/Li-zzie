@@ -53,25 +53,30 @@ I love understanding how things work and how can I improve them.
 
 *A little collection of things I've been growing...*
 
-### 🌸 Cybersecurity garden
+### 🌸 Cybersecurity garden 🍍
 
 | Project | Description |
 |---|---|
 | [🔐 SIEM Home Lab](https://github.com/Li-zzie/siem-home-lab) | A SOC-style monitoring environment using Windows and Linux logs to detect simulated attacks. |
 | [🦕 Stegosaurus](https://github.com/Li-zzie/Stegosaurus) | A Python steganography and CTF flag-hunting toolkit. |
 
-### 🤖 The AI greenhouse
+### 🤖 AI greenhouse 🔥
 
 | Project | Description |
 |---|---|
 | [🧠 My Agent](https://github.com/Li-zzie/my-agent) | A local AI agent built with Python and Ollama, exploring tool use, web research and document creation. |
 
+### 📟 The coding corner 🐍
+
+| Project | Description |
+|---|---|
+| [🎄 Advent of Code 2026](YOUR-REPOSITORY-LINK) | My first Advent of Code! Working through Python challenges, experimenting with different approaches and learning more about problem-solving and code efficiency. |
 ---
 
 ## 🧰 My inventory
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,bash,powershell,git,github,vscode,docker,windows&theme=light" alt="Technical skills" />
+  <img src="https://skillicons.dev/icons?i=linux,python,linux,bash,powershell,git,github,vscode,docker,windows&theme=light" alt="Technical skills" />
 </p>
 
 ---
