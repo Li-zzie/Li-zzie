@@ -70,7 +70,7 @@ I love understanding how things work and how can I improve them.
 
 | Project | Description |
 |---|---|
-| [🎄 Advent of Code 2026](YOUR-REPOSITORY-LINK) | My first Advent of Code! Working through Python challenges, experimenting with different approaches and learning more about problem-solving and code efficiency. |
+| [🎄 Advent of Code 2026](https://github.com/Li-zzie/advent-of-code-2026) | My first Advent of Code! Working through Python challenges, experimenting with different approaches and learning more about problem-solving and code efficiency. |
 ---
 
 ## 🧰 My inventory
